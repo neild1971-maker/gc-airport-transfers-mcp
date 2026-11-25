@@ -8,23 +8,24 @@ This repository is documentation only. There is no application source code here.
 
 - **URL:** `https://gc-airporttransfers.com/wp-json/atb-gateway/v1/mcp`
 - **Transport:** Streamable HTTP
-- **Authentication:** OAuth required (OAuth 2.1 with PKCE). Unauthenticated requests receive `401`.
+- **Authentication:** `get_service_info`, `get_quote` and `check_availability` can be called without signing in. `request_booking` requires OAuth 2.1 with PKCE. Payment is never taken through the MCP tools.
 
 ## Official MCP Registry
 
 - **Name:** `com.gc-airporttransfers/booking`
-- **Registry search:** https://registry.modelcontextprotocol.io/v0.1/servers?search=com.gc-airporttransfers
+- **Version:** `2.4.4` (latest)
+- **Registry search:** https://registry.modelcontextprotocol.io/v0.1/servers?search=com.gc-airporttransfers/booking&version=latest
 
 ## Tools
 
-| Tool | Purpose |
-| --- | --- |
-| `get_service_info` | Fleet, policies, service area and contact details |
-| `get_quote` | Exact fixed-price quote for a route (read-only) |
-| `check_availability` | Whether a pick-up date and time can be booked (read-only) |
-| `request_booking` | Lodges a booking request for the operator to confirm |
+| Tool | Sign-in | Purpose |
+| --- | --- | --- |
+| `get_service_info` | Not required | Fleet, policies, service area and contact details |
+| `get_quote` | Not required | Exact fixed-price quote for a route (read-only) |
+| `check_availability` | Not required | Whether a pick-up date and time can be booked (read-only) |
+| `request_booking` | Required | Lodges a booking request for the operator to confirm |
 
-Payment is never taken through the MCP tools. The operator confirms every booking and the customer pays by an emailed link.
+The operator confirms every booking. The customer pays by an emailed link, not through the MCP tools.
 
 ## Website and docs
 
@@ -33,7 +34,7 @@ Payment is never taken through the MCP tools. The operator confirms every bookin
 
 ## Client configuration (remote)
 
-Example for an MCP client that supports a remote Streamable HTTP server with OAuth:
+Example for an MCP client that supports a remote Streamable HTTP server:
 
 ```json
 {
@@ -45,7 +46,7 @@ Example for an MCP client that supports a remote Streamable HTTP server with OAu
 }
 ```
 
-Connect with an OAuth-capable MCP client. The server returns `401` with a `resource_metadata` pointer until the client completes OAuth.
+Connect with an MCP client and call `get_quote` or `check_availability` without signing in. When the client calls `request_booking`, the server returns `401` with a `resource_metadata` pointer until the client completes OAuth.
 
 ## License
 
