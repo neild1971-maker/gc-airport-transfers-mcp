@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gc-airport-transfers": {
+      "type": "http",
+      "url": "https://gc-airporttransfers.com/wp-json/atb-gateway/v1/mcp"
+    }
+  }
+}

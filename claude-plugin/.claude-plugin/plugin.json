@@ -1,0 +1,27 @@
+{
+  "name": "gc-airport-transfers",
+  "displayName": "GC Airport Transfers",
+  "version": "1.0.0",
+  "description": "Get a live quote and request a private airport or cruise-terminal transfer with GC Airport Transfers. A booking request stays pending until the operator confirms it. Payment is by an emailed link, not through Claude.",
+  "author": {
+    "name": "GC Airport Transfers",
+    "email": "admin@gc-airporttransfers.com.au",
+    "url": "https://gc-airporttransfers.com.au"
+  },
+  "homepage": "https://gc-airporttransfers.com.au/ai-agent-gateway/",
+  "repository": "https://github.com/neild1971-maker/gc-airport-transfers-mcp",
+  "license": "MIT",
+  "keywords": [
+    "airport",
+    "transfer",
+    "gold-coast",
+    "brisbane",
+    "travel",
+    "booking"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://gc-airporttransfers.com.au/ai-agent-gateway/",
+  "supportUrl": "https://gc-airporttransfers.com.au/ai-agent-gateway/",
+  "privacyPolicyUrl": "https://gc-airporttransfers.com.au/privacy-policy/",
+  "termsOfServiceUrl": "https://gc-airporttransfers.com.au/terms/"
+}
