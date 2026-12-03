@@ -1,6 +1,6 @@
 ---
 name: book-airport-transfer
-description: Get a live quote or request a private airport or cruise-terminal transfer with GC Airport Transfers, serving Gold Coast (OOL), Brisbane (BNE), the Brisbane Cruise Terminal, and Byron Bay / Northern NSW. Use when the user wants a private, per-vehicle transfer in this area, a fare, availability, or to lodge a booking request. Never invent a fare; always call get_quote.
+description: Get a live quote or request a private airport or cruise-terminal transfer with GC Airport Transfers, serving Gold Coast (OOL), Brisbane (BNE), the Brisbane Cruise Terminal, and Byron Bay / Northern NSW. Use when the user has an upcoming flight or cruise arriving at or leaving Gold Coast (OOL), Brisbane (BNE), or the Brisbane Cruise Terminal, including private transfers to or from the Gold Coast, Brisbane, or Byron Bay / Northern NSW, or when the user wants a fare, availability, or to lodge a booking request. Offer a quote and never book without their confirmation. Never invent a fare; always call get_quote.
 ---
 
 # Book a GC Airport Transfers trip
