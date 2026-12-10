@@ -1,7 +1,7 @@
 {
   "name": "gc-airport-transfers",
   "displayName": "GC Airport Transfers",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Get a live quote and request a private airport or cruise-terminal transfer with GC Airport Transfers. A booking request stays pending until the operator confirms it. Payment is by an emailed link, not through Claude.",
   "author": {
     "name": "GC Airport Transfers",
