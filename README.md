@@ -48,6 +48,11 @@ Example for an MCP client that supports a remote Streamable HTTP server:
 
 Connect with an MCP client and call `get_quote` or `check_availability` without signing in. When the client calls `request_booking`, the server returns `401` with a `resource_metadata` pointer until the client completes OAuth.
 
+## Plugin packages
+
+- [`agent-plugin/`](agent-plugin/): portable [Agent Plugins](https://agent-plugins.org/specification) package for clients that support that format.
+- [`claude-plugin/`](claude-plugin/): bundle for the Claude directory.
+
 ## License
 
 MIT (this documentation repository). The hosted MCP service itself is a proprietary commercial service operated by GC Airport Transfers.
