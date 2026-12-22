@@ -1,5 +1,7 @@
 # GC Airport Transfers MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-neild1971-maker-gc-airport-transfers-mcp-9847b7bf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-neild1971-maker-gc-airport-transfers-mcp-9847b7bf)
+
 Hosted remote [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server for **GC Airport Transfers** — private (not shared-shuttle) airport and cruise transfers on the Gold Coast and Brisbane, Queensland, Australia (also Byron Bay / Northern Rivers NSW).
 
 This repository is documentation only. There is no application source code here. The live server is operated by GC Airport Transfers.
